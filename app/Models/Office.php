@@ -1,0 +1,24 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\HasMany;
+
+class Office extends Model
+{
+    protected $fillable = [
+        'name',
+        'number',
+        'floor',
+        'building',
+        'type',
+        'area',
+        'description'
+    ];
+
+    public function equipment(): HasMany
+    {
+        return $this->hasMany(Equipment::class);
+    }
+}

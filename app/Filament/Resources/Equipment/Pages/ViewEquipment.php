@@ -1,0 +1,21 @@
+<?php
+
+// app/Filament/Resources/EquipmentResource/Pages/ViewEquipment.php
+namespace App\Filament\Resources\EquipmentResource\Pages;
+
+use App\Filament\Resources\EquipmentResource;
+use Filament\Actions;
+use Filament\Resources\Pages\ViewRecord;
+
+class ViewEquipment extends ViewRecord
+{
+    protected static string $resource = EquipmentResource::class;
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            Actions\EditAction::make(),
+            Actions\DeleteAction::make(),
+        ];
+    }
+}
